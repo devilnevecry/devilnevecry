@@ -1,6 +1,17 @@
 <h1 align="center"> devilnevecry </h1>
 
-###
+<p align="center">
+  Building production-oriented personal projects: web platforms, Telegram automation,<br/>
+  and local-first developer tooling — with tests, docs and releases, not just demos.
+</p>
+
+<p align="center">
+  <a href="#featured-projects"><b>Featured projects</b></a> ·
+  <a href="#stack"><b>Stack</b></a> ·
+  <a href="#contact"><b>Contact</b></a>
+</p>
+
+## Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
@@ -59,6 +70,37 @@
     <img alt="github-snake" src="https://raw.githubusercontent.com/devilnevecry/devilnevecry/refs/heads/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
+
+## Featured projects
+
+- **[Zooffer](https://github.com/devilnevecry/Zooffer)** — animal discovery and
+  matching platform: FastAPI backend, Next.js site and Telegram bot/Mini App
+  sharing one service layer, privacy-by-design public profiles, RBAC admin
+  and a payment-provider interface.
+- **[kilohub](https://github.com/devilnevecry/kilohub)** — local control panel
+  for multiple isolated Kilo CLI accounts: tasks, quotas, model/MCP catalogues
+  and git-worktree orchestration from one `127.0.0.1` UI.
+- **[psychologist_site](https://github.com/devilnevecry/psychologist_site)** —
+  a psychologist's website plus Telegram booking bot sharing one SQLite
+  schedule, so a slot cannot be booked twice through either channel.
+- **[QA-Portfolio](https://github.com/devilnevecry/QA-Portfolio)** — QA
+  engineer portfolio: test design, bug reports, API/SQL/UI automation,
+  log analysis and performance testing, with real run logs and evidence.
+- **[stegacrypt](https://github.com/devilnevecry/stegacrypt)** — CLI that
+  hybrid-encrypts a message (AES-256-GCM + RSA-OAEP) and hides it in a PNG
+  via LSB steganography. Released as v2.0.0.
+- **[QuickBackup](https://github.com/devilnevecry/QuickBackup)** — predictable
+  ZIP/TAR backups with atomic writes, SHA-256 manifests, `--verify` and
+  retention. Released as v2.0.0.
+
+## Principles
+
+- **Local-first ownership** — the stack runs on your own machine/hosting
+  without a mandatory SaaS subscription in the middle.
+- **Privacy by schema** — public DTOs by allowlist, secrets out of git,
+  personal data minimized and hashed where possible.
+- **Finished, not just started** — tests, CI, changelogs and release tags
+  are part of "done" for every project above.
 
 ## Contact
 
